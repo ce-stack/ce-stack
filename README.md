@@ -25,16 +25,12 @@
 
 ### 📈 *GitHub Analytics*
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ce-stack&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&text_color=ffffff" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ce-stack&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&text_color=ffffff" />
   <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=ce-stack&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
   <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=ce-stack&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<p align="center">
-  🧩 Note: Stats include private contributions and commits from closed-source projects.
 </p>
 
 ---
