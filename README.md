@@ -1,45 +1,64 @@
-<h1 align="center">Hi there! 👋 I'm Amir Mohammed</h1>
+<!-- Profile Header -->
+<h1 align="center">👋 Hey, I'm <span style="color:#4FC3F7;">Amir Mohammed</span></h1>
+<h3 align="center">🚀 Full Stack Developer | Open Source Contributor | Tech Enthusiast</h3>
+
 <p align="center">
-🚀 <strong>Full Stack Developer | Open Source Contributor | Tech Enthusiast</strong>  
+  <a href="https://github.com/ce-stack"><img src="https://komarev.com/ghpvc/?username=ce-stack&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/></a>
 </p>
 
 ---
 
-### **🚀 About Me**
-- 💻 Passionate about **web development & open-source contributions**    
-- 🌱 Learning and improving **DevOps & Cloud Technologies**  
-- 🎯 Goal: **Build scalable applications with modern technologies**  
-- ⚡ Fun fact: **I love solving coding challenges!**  
+### 🧭 **About Me**
+💻 Passionate about building **modern web applications** and contributing to **open source projects**.  
+🌱 Currently exploring **DevOps, CI/CD, and Cloud technologies**.  
+🎯 Striving to develop **scalable, efficient, and maintainable solutions**.  
+⚡ Fun fact: I enjoy solving algorithmic challenges & improving system design.
 
 ---
 
-### **🛠️ Tech Stack & Tools**
+### 🛠️ **Tech Stack**
 <p align="center">
-    <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-    <img src="https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-    <img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=js,php,python,nodejs,laravel,vue,mysql,git,linux,docker" />
 </p>
 
 ---
 
-### **📊 GitHub Stats**
+### 📈 **GitHub Analytics**
 <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=ce-stack&show_icons=true&theme=dark" height="150" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ce-stack&theme=dark" height="150" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ce-stack&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&text_color=ffffff" />
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=ce-stack&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=ce-stack&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---
 
-### **🌍 Connect with Me**
+### 🌐 **Connect with Me**
 <p align="center">
-    <a href="https://www.linkedin.com/in/amir-mohammed-1b7ab71bb/"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=linkedin" /></a>
-    <a href="mailto:amir.mohmmed.hamed@gmail.com"><img src="https://img.shields.io/badge/-Email-red?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/amir-mohammed-1b7ab71bb/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:amir.mohmmed.hamed@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/ce-stack">
+    <img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://wa.me/201017838635">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-✨ _"Code, learn, and grow!"_
+### 💬 **Quote I Live By**
+> _“Code. Learn. Build. Repeat.”_  
+> _– Amir Mohammed_
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:42A5F5&height=120&section=footer"/>
+</p>
