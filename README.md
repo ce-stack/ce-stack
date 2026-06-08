@@ -18,7 +18,7 @@
 
 ### 🛠 *Tech Stack*
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,php,python,nodejs,laravel,vue,mysql,git,linux,docker,Golang,Java,springboot" />
+  <img src="https://skillicons.dev/icons?i=js,php,python,nodejs,laravel,vue,mysql,git,linux,docker,go,java,spring" />
 </p>
 
 
